@@ -35,3 +35,16 @@ Acid Rain turns ordinary weather into a configurable survival hazard. Find shelt
 Place the ZIP in `<world>/datapacks/`, then run `/reload`.
 
 Minecraft Java Edition **1.21.11** · Vanilla datapack · Namespace `x1miya` · All Rights Reserved · X1miyaStudio
+
+## In-Game Gallery
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_acid_rain_storm.png" alt="Acid Rain — Stormy Pine Valley Outpost" width="100%" /><br/><sub>Acid Rain — Stormy Pine Valley Outpost</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_acid_rain_wide.png" alt="Acid Rain — Alpine Outpost & Corroded Yard" width="100%" /><br/><sub>Acid Rain — Alpine Outpost & Corroded Yard</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_acid_rain_shelter.png" alt="Acid Rain — Safe Under Shelter" width="100%" /><br/><sub>Acid Rain — Safe Under Shelter</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/04_acid_rain_chem_armor.png" alt="Acid Rain — Chemical Protection Gear" width="100%" /><br/><sub>Acid Rain — Chemical Protection Gear</sub></td>
+  </tr>
+</table>

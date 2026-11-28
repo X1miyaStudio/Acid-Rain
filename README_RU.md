@@ -35,3 +35,16 @@
 Помести ZIP в `<мир>/datapacks/`, затем выполни `/reload`.
 
 Minecraft Java Edition **1.21.11** · Ванильный датапак · Namespace `x1miya` · All Rights Reserved · X1miyaStudio
+
+## Галерея скриншотов
+
+<table>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/01_acid_rain_storm.png" alt="Кислотный шторм у таёжного аванпоста" width="100%" /><br/><sub>Кислотный шторм у таёжного аванпоста</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/02_acid_rain_wide.png" alt="Общий план аванпоста и коррозии" width="100%" /><br/><sub>Общий план аванпоста и коррозии</sub></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="MEDIA/screenshots/03_acid_rain_shelter.png" alt="Безопасность под укрытием" width="100%" /><br/><sub>Безопасность под укрытием</sub></td>
+    <td align="center"><img src="MEDIA/screenshots/04_acid_rain_chem_armor.png" alt="Комплект химической защиты в инвентаре" width="100%" /><br/><sub>Комплект химической защиты в инвентаре</sub></td>
+  </tr>
+</table>
