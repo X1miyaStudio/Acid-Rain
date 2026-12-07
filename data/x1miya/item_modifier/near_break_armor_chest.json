@@ -1,7 +1,7 @@
 [
   {
     "function": "minecraft:set_damage",
-    "damage": 0.995833333,
+    "damage": 0.004166667,
     "add": false
   }
 ]
