@@ -1,10 +1,6 @@
-scoreboard players set @s x1miya.ar.head 164
-scoreboard players set @s x1miya.ar.chest 239
-scoreboard players set @s x1miya.ar.legs 224
-scoreboard players set @s x1miya.ar.feet 194
-item modify entity @s armor.head x1miya:near_break_armor_head
-item modify entity @s armor.chest x1miya:near_break_armor_chest
-item modify entity @s armor.legs x1miya:near_break_armor_legs
-item modify entity @s armor.feet x1miya:near_break_armor_feet
+execute if items entity @s armor.head minecraft:iron_helmet[minecraft:custom_data~{x1miya_acid_rain_gear:"chem"}] run item modify entity @s armor.head x1miya:near_break_armor_head
+execute if items entity @s armor.chest minecraft:iron_chestplate[minecraft:custom_data~{x1miya_acid_rain_gear:"chem"}] run item modify entity @s armor.chest x1miya:near_break_armor_chest
+execute if items entity @s armor.legs minecraft:iron_leggings[minecraft:custom_data~{x1miya_acid_rain_gear:"chem"}] run item modify entity @s armor.legs x1miya:near_break_armor_legs
+execute if items entity @s armor.feet minecraft:iron_boots[minecraft:custom_data~{x1miya_acid_rain_gear:"chem"}] run item modify entity @s armor.feet x1miya:near_break_armor_feet
 function x1miya:acid_rain/debug_armor
-tellraw @s {"text":"Chemical armor corrosion is set one step before breaking.","color":"yellow"}
+tellraw @s {"text":"Chemical armor durability is set to 1 point remaining.","color":"yellow"}
